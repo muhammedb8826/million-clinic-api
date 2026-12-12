@@ -1,5 +1,5 @@
 {
-  "name": "charity-portal",
+  "name": "birra-cms",
   "version": "0.1.0",
   "private": true,
   "description": "A Strapi application",
@@ -17,6 +17,7 @@
   },
   "dependencies": {
     "@arshiash80/strapi-plugin-iconhub": "^1.1.1",
+    "@strapi/admin": "5.35.0",
     "@strapi/plugin-cloud": "5.35.0",
     "@strapi/plugin-users-permissions": "5.35.0",
     "@strapi/strapi": "5.35.0",
@@ -34,6 +35,9 @@
     "@types/react": "^18",
     "@types/react-dom": "^18",
     "typescript": "^5"
+  },
+  "overrides": {
+    "@strapi/admin": "5.35.0"
   },
   "engines": {
     "node": ">=20.0.0 <=24.x.x",
